@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Draggable Element</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f0f0f0;
+    }
+
+    #draggable{
+      width: 100px;
+      height: 100px;
+      background-color: #3498db;
+      position: absolute;
+      cursor: grab;
+      border-radius: 10px;
+      z-index: 1;
+    }
+
+
+    #draggable:active {
+      cursor: grabbing;
+    }
+
+  </style>
+</head>
+<body>
+  <div id="draggable" ondblclick="doubleClick()"></div>
+
+
+  <script>
+    const draggable = document.getElementById("draggable");
+
+    let isDragging = false;
+    let offsetX, offsetY;
+
+    // Mouse down event
+    draggable.addEventListener("mousedown", (event) => {
+      isDragging = true;
+      offsetX = event.clientX - draggable.offsetLeft;
+      offsetY = event.clientY - draggable.offsetTop;
+      draggable.style.cursor = "grabbing";
+    });
+
+    // Mouse move event
+    document.addEventListener("mousemove", (event) => {
+      if (isDragging) {
+        draggable.style.left = `${event.clientX - offsetX}px`;
+        draggable.style.top = `${event.clientY - offsetY}px`;
+      }
+    });
+
+    // Mouse up event
+    document.addEventListener("mouseup", () => {
+      isDragging = false;
+      draggable.style.cursor = "grab";
+    });
+
+    function doubleClick(){
+      const newElement = document.createElement('div');
+      console.log(newElement);
+      newElement.style.width = '100px';
+      newElement.style.height = "100px";
+      newElement.style.backgroundColor = "#3498db";
+      newElement.style.zIndex = "0";
+      newElement.style.borderRadius = "10px";
+      newElement.style.position = "absolute";
+      
+
+      document.body.append(newElement);
+
+    }
+  </script>
+</body>
+</html>

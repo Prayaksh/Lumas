@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Lumas">
+    <meta name="description" content="dadaism by Lumas">
+    <title>Porfolio</title>
+    <link rel="icon" href="" type="image/x-icon">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav id="navbar">
+        <div id="navlogo">
+            <p>Luma<span style="color: #007FFF;">s</span></p>
+        </div>
+        <ul id="navgroup">
+            <li id="Home">
+                <a href="#Home">Home</a>
+            </li>
+            <li id="Projects">
+                <a href="project/project.html">
+                    Project<span style="color: #007FFF;">s</span>
+                </a>
+            </li>
+            <li id="Aboutus">
+                <a href="">About U<span style="color: #007FFF;">s</span>
+                </a>
+            </li>
+        </ul>
+        <div id="menu-toggle">☰</div>
+    </nav>
+    <div id="firstpage">
+        <div id="fpelements">
+            <h1 id="mainline">
+                Building bridge<span style="color: #007FFF;">s</span> between imagination and reality<span style="color: #007FFF;">.</span>
+            </h1>
+            <!-- <h1 id="secondline">
+                " We’re not in Kansas anymore."
+            </h1> -->
+            <p id="subline">A complete website design and development platform.</p>
+            <button id="contactme" onclick="openContactForm()">Contact</button>
+        </div>
+        <div class="contactform" style="display: none;">
+            <form onsubmit="formSubmit(event)">
+                <h2>Contact Us</h2>
+                <button class="closebutton" onclick="closeContactForm()"><h6>X</h6></button>
+                <label for="name" >
+                    Your Name:
+                </label>
+                <input type="text" id="name" name="name" required placeholder="Ranchod Das Chanchad">
+                <label for="email">
+                    Your Email:
+                </label>
+                <input type="email" id="email" name="email" required placeholder="Rancho@abc.com">
+                <label for="message">
+                    Your Message:
+                </label>
+                <textarea id="message" name="message" required placeholder="Website idea"></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </div>
+        <div id="transelement">
+            <a href="#desingtab" class="tab" onclick="tabshift(this)" id="designTab">
+                Design
+            </a>
+            <a href="#developtab" class="tab"onclick="tabshift(this)">
+                Develop
+            </a>
+            <a href="#deploytab" class="tab" onclick="tabshift(this)">
+                Deploy
+            </a>
+        </div>
+        <div class="tabcontent">
+        </div>
+    </div>
+    <div id="secondpage">
+        <div class="infscroll">
+            <div class="infscrollcontainer1">
+                <img class="logoclass1" src="Microsoft_logo.svg" alt=""></img>
+                <img class="logoclass2" src="newyorktimes-9d76d7f338f5.svg" alt=""></img>
+                <img class="logoclass3" src="DaVinci_Resolve_17_logo.svg" alt=""></img>
+                <img class="logoclass4" src="american-airlines-a2b13c8fbe08.svg" alt=""></img>
+                <img class="logoclass5" src="Visual_Studio_Code_1.35_icon.svg" alt=""></img>
+            </div>
+            <div class="infscrollcontainer2">
+                <img class="logoclass6" src="Apple_logo_grey.svg" alt=""></img>
+                <img class="logoclass7" src="LENOVO_logo_(1984-2003).svg" alt=""></img>
+                <img class="logoclass8" src="shopify-3fed3011ac81.svg" alt=""></img>
+                <img class="logoclass9" src="Inkscape_Logo.svg" alt=""></img>
+                <img class="logoclass10" src="mercedes-b9190458c80e.svg" alt=""></img>
+            </div>
+        </div>
+        <div class="testimonials">
+            <div class="testworks">
+                <div class="testworksimage"></div>
+            </div>
+            <div class="testquotes">
+                <div class="testquotessign">
+                    <h3>"</h3>
+                </div>
+                <div class="testquotesquote">
+                    <h3>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Id expedita libero repellendus debitis enim quasi reprehenderit dolorum quam nam distinctio adipisci.
+                    </h3>
+                </div>
+                <div class="testquotesname">
+                    <h5>
+                        <div class="testquotesname2">Devil Lal Singh</div>
+                        <div class="testquotescompany">Devil Inc. Pvt. Ltd.</div>
+                    </h5>
+                </div>
+            </div>
+            <div class="jumptoproject">
+                <div class="horizontalline"></div>
+                <h3>
+                    <a href="project/project.html" class="jumptoprojecttext">
+                        Jump to the project<img src="line_end_arrow_notch_24dp_007FFF_FILL0_wght400_GRAD0_opsz24.svg" alt="" class="arrow">
+                    </a>
+                </h3>
+            </div>
+            <div class="verticalline"></div>
+        </div>
+    </div>
+    <div class="thirdpage">
+        <div class="skillsets">
+            <div class="scales">
+                <div class="expert level">Expert</div>
+                <div class="advanced level">Advanced</div>
+                <div class="proficient level">Proficient</div>
+                <div class="intermediate level">Intermediate</div>
+                <div class="beginner level">Beginner</div>
+            </div>
+            <div class="skills">
+                <div class="bar programming">
+                    <h3>95%</h3>
+                    <h5>Programming</h5>
+                </div>
+                <div class="bar designing">
+                    <h3>85%</h3>
+                    <h5>Design</h5>
+                </div>
+                <div class="bar communication">
+                    <h3>78%</h3>
+                    <h5>Communication</h5>
+                </div>
+                <div class="bar functionality">
+                    <h3>90%</h3>
+                    <h5>Functionality</h5>
+                </div>
+                <div class="bar deployment">
+                    <h3>80%</h3>
+                    <h5>Deployment</h5>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src = "script.js"></script>
+</body>
+</html>
+
+<!-- Notes-
+ fonts- 
+ Specia Elite - johny depp wala font
+ abril fatface - times new roman yet fat
+ orbitrion
+
+
+ colors-
+ black - #121212
+ white - #fffff0
+
+ -->

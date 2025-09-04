@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="124.84249mm"
+   height="92.237915mm"
+   viewBox="0 0 124.84249 92.237915"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   sodipodi:docname="Animated images.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.4142136"
+     inkscape:cx="128.33988"
+     inkscape:cy="155.20993"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer2" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-40.284916,-36.194515)">
+    <rect
+       style="opacity:1;fill:#121212;fill-opacity:1;stroke:#002a54;stroke-width:0;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke"
+       id="rect1"
+       width="121.55212"
+       height="89.061775"
+       x="43.575287"
+       y="39.370651"
+       ry="10.320463"
+       inkscape:label="shadow" />
+    <rect
+       style="mix-blend-mode:normal;fill:#007fff;fill-opacity:1;stroke:#fffff0;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke"
+       id="rect1-1"
+       width="121.55212"
+       height="89.061775"
+       x="40.534916"
+       y="36.444515"
+       ry="10.320463"
+       inkscape:label="main screen" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="objects"
+     transform="translate(-40.284916,-36.194515)">
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.1111px;font-family:Orbitron;-inkscape-font-specification:Orbitron;fill:#121212;fill-opacity:1;stroke:#121212;stroke-width:0.52;stroke-dasharray:none;paint-order:fill markers stroke"
+       x="70.532425"
+       y="84.75116"
+       id="text1"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         style="font-size:14.1111px;fill:#121212;fill-opacity:1;stroke-width:0.52;stroke-dasharray:none"
+         x="70.532425"
+         y="84.75116">LUMAS</tspan></text>
+  </g>
+</svg>
